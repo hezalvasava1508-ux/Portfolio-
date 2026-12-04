@@ -121,9 +121,9 @@ export default function Hero() {
           </div>
 
           <div className="p-4 rounded-xl bg-slate-900/50 border border-slate-800/60">
-            <div className="text-xl sm:text-2xl font-bold font-mono text-white">3+ Core</div>
+            <div className="text-xl sm:text-2xl font-bold font-mono text-white">2 Core</div>
             <div className="text-xs text-emerald-400 font-medium mt-0.5">Flagship Projects</div>
-            <div className="text-[11px] text-slate-400 mt-1">Full-Stack, Android & Frontend</div>
+            <div className="text-[11px] text-slate-400 mt-1">Full-Stack Java & Frontend</div>
           </div>
         </div>
       </div>

@@ -5,7 +5,6 @@ import {
 import { PORTFOLIO_DATA, Project } from '../data/portfolioData';
 import CareerRecommenderModal from './modals/CareerRecommenderModal';
 import ResumeBuilderModal from './modals/ResumeBuilderModal';
-import IdeaGeneratorModal from './modals/IdeaGeneratorModal';
 
 export default function Projects() {
   const { projects } = PORTFOLIO_DATA;
@@ -29,12 +28,12 @@ export default function Projects() {
             </h2>
           </div>
           <p className="text-xs text-slate-400 max-w-md">
-            Interactive software projects demonstrating backend Java architecture, dynamic web frontends, and native Android development.
+            Interactive software projects demonstrating backend Java architecture and dynamic web frontends.
           </p>
         </div>
 
         {/* Projects Grid */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {projects.map((project, index) => (
             <div
               key={project.id}
@@ -117,11 +116,6 @@ export default function Projects() {
 
       <ResumeBuilderModal
         isOpen={activeSimulator === 'resume-builder'}
-        onClose={() => setActiveSimulator(null)}
-      />
-
-      <IdeaGeneratorModal
-        isOpen={activeSimulator === 'idea-generator'}
         onClose={() => setActiveSimulator(null)}
       />
     </section>

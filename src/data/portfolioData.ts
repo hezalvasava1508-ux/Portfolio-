@@ -1,11 +1,11 @@
 export interface Project {
   id: string;
   title: string;
-  category: 'Full-Stack' | 'Frontend' | 'Mobile';
+  category: 'Full-Stack' | 'Frontend';
   technologies: string[];
   description: string[];
   highlight: string;
-  demoType: 'career-recommender' | 'resume-builder' | 'idea-generator';
+  demoType: 'career-recommender' | 'resume-builder';
 }
 
 export interface SkillCategory {
@@ -146,20 +146,6 @@ export const PORTFOLIO_DATA = {
         "Provides instant format switching, section reordering, and clean printable output.",
       ],
       demoType: "resume-builder",
-    },
-    {
-      id: "idea-generator",
-      title: "Project Idea Generator Application",
-      category: "Mobile",
-      technologies: ["Android Studio", "Java", "XML"],
-      highlight: "Domain-Based Idea Discovery with Structured Learning Paths",
-      description: [
-        "Built an Android application generating project ideas by technology domain and difficulty level.",
-        "Features category-based filtering (Web, Android, AI, Core Java) and structured learning suggestions.",
-        "Includes architectural breakdowns and milestone roadmaps for student developers.",
-        "Clean, responsive XML UI optimized for mobile touch ergonomics.",
-      ],
-      demoType: "idea-generator",
     },
   ] as Project[],
 
